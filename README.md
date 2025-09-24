@@ -1,0 +1,61 @@
+Frontend Mentor - QR code component solution
+This is a solution to the QR code component challenge on Frontend Mentor. Frontend Mentor challenges help you improve your coding skills by building realistic projects.
+
+Table of contents
+Overview
+Screenshot
+Links
+My process
+Built with
+What I learned
+Continued development
+Useful resources
+Author
+Overview
+Screenshot
+
+
+My process
+Built with
+Semantic HTML5 markup
+CSS custom properties
+Flexbox
+Mobile-first workflow
+Google Fonts
+What I learned
+This project helped me practice creating a responsive component using flexbox. I focused on creating clean, semantic HTML and well-organized CSS.
+
+Some key aspects I'm proud of:
+
+<main>
+  <div class="card">
+    <img src="./images/image-qr-code.png" alt="QR code to frontendmentor.io">
+    <div class="card-content">
+      <h2>Improve your front-end skills by building projects</h2>
+      <p>Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
+    </div>
+  </div>
+</main>
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: hsl(212, 45%, 89%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem;
+}
+Continued development
+In future projects, I'd like to focus more on:
+
+Implementing more advanced CSS techniques
+Improving accessibility features
+Learning CSS Grid for more complex layouts
+Exploring CSS animations for interactive elements
+Useful resources
+MDN Web Docs - Comprehensive reference for HTML and CSS.
+CSS-Tricks Flexbox Guide - This helped me understand flexbox layout concepts.
+Google Fonts - For finding and implementing web fonts.
+Author
+Frontend Mentor - @peter ogundipe
